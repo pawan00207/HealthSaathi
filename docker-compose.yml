@@ -24,7 +24,7 @@ services:
       - "6379:6379"
 
   backend:
-    build: ./backend
+    build: ./swasthsaathi-backend
     env_file:
       - ./.env.local
     ports:
@@ -34,7 +34,7 @@ services:
       - mongo
       - redis
     volumes:
-      - ./backend:/app
+      - ./swasthsaathi-backend:/app
       - ./storage:/app/storage
 
   frontend:
